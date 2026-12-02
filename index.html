@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRC Refrigeração & Climatização®️ | Sistemas Centrais, Chillers, PMOC e Refrigeração Industrial</title>
+    <meta name="description" content="IRC Refrigeração & Climatização em Fortaleza - CE: Sistemas Centrais e Chillers, Contratos PMOC, Refrigeração Comercial e Industrial, Contêineres Refrigerados e Ar-Condicionado.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuração Customizada do Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#0A192F',
+                            navyLight: '#112240',
+                            blue: '#0284C7',
+                            ice: '#38BDF8',
+                            surface: '#F8FAFC',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(10, 25, 47, 0.08)',
+                        'glow': '0 0 28px rgba(56, 189, 248, 0.28)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Estilos Customizados para Glassmorphism, Scroll e Sliders -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 5.5rem;
+        }
+
+        body {
+            background-color: #F8FAFC;
+            color: #0F172A;
+            overflow-x: hidden;
+        }
+
+        .glass-header {
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+        }
+
+        .glass-panel {
+            background: rgba(17, 34, 64, 0.74);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(56, 189, 248, 0.24);
+        }
+
+        .hero-bg {
+            background-color: #0A192F;
+            background-image: 
+                radial-gradient(circle at 82% 18%, rgba(2, 132, 199, 0.28) 0%, rgba(10, 25, 47, 0) 48%),
+                radial-gradient(circle at 15% 85%, rgba(56, 189, 248, 0.14) 0%, rgba(10, 25, 47, 0) 45%),
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+        }
+
+        /* Custom Range Slider para Calculadora */
+        input[type=range].btu-slider {
+            -webkit-appearance: none;
+            width: 100%;
+            background: transparent;
+        }
+
+        input[type=range].btu-slider:focus {
+            outline: none;
+        }
+
+        input[type=range].btu-slider::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 8px;
+            cursor: pointer;
+            background: #CBD5E1;
+            border-radius: 999px;
+        }
+
+        input[type=range].btu-slider::-webkit-slider-thumb {
+            height: 24px;
+            width: 24px;
+            border-radius: 50%;
+            background: #0284C7;
+            border: 4px solid #FFFFFF;
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.45);
+            cursor: pointer;
+            -webkit-appearance: none;
+            margin-top: -8px;
+            transition: transform 0.15s ease, background-color 0.15s ease;
+        }
+
+        input[type=range].btu-slider::-webkit-slider-thumb:hover {
+            transform: scale(1.12);
+            background: #0369A1;
+        }
+
+        /* Pulso suave no botão flutuante do WhatsApp */
+        @keyframes pulseRing {
+            0% { transform: scale(0.95); opacity: 0.7; }
+            70% { transform: scale(1.3); opacity: 0; }
+            100% { transform: scale(1.3); opacity: 0; }
+        }
+        .whatsapp-pulse::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 9999px;
+            background-color: #16A34A;
+            z-index: -1;
+            animation: pulseRing 2.2s infinite;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-blue selection:text-white">
+
+    <!-- ===================================================================== -->
+    <!-- 1. HEADER / NAVEGAÇÃO FIXA (EXATAMENTE: INÍCIO, SERVIÇOS, BENEFÍCIOS,  -->
+    <!--    CONTATO E BOTÃO SOLICITAR ORÇAMENTO SEM QUEBRA DE LINHA)           -->
+    <!-- ===================================================================== -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-header transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 gap-4">
+                
+                <!-- Logo Original em SVG Cristal de Gelo -->
+                <a href="#inicio" class="flex items-center gap-3 shrink-0 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-navy via-brand-blue to-brand-ice flex items-center justify-center text-white shadow-md shadow-sky-900/15 group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="12" y1="2" x2="12" y2="22"></line>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+                            <line x1="19.07" y1="4.93" x2="4.93" y2="19.07"></line>
+                            <polyline points="9 5 12 8 15 5"></polyline>
+                            <polyline points="15 19 12 16 9 19"></polyline>
+                            <polyline points="5 9 8 12 5 15"></polyline>
+                            <polyline points="19 15 16 12 19 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="whitespace-nowrap">
+                        <span class="font-display font-extrabold text-xl tracking-tight text-brand-navy block leading-none">
+                            IRC <span class="text-brand-blue">Refrigeração</span>
+                        </span>
+                        <span class="text-[11px] font-semibold text-slate-500 tracking-wider uppercase block mt-1">
+                            & Climatização®️
+                        </span>
+                    </div>
+                <!-- Links Desktop (5 links enxutos + whitespace-nowrap) -->
+                <nav class="hidden md:flex items-center gap-5 lg:gap-7 text-sm font-medium text-slate-700">
+                    <a href="#inicio" class="whitespace-nowrap hover:text-brand-blue transition-colors py-2">Início</a>
+                    <a href="#servicos" class="whitespace-nowrap hover:text-brand-blue transition-colors py-2">Serviços</a>
+                    <a href="#beneficios" class="whitespace-nowrap hover:text-brand-blue transition-colors py-2">Benefícios</a>
+                    <a href="#calculadora" class="whitespace-nowrap hover:text-brand-blue transition-colors py-2">Calculadora</a>
+                    <a href="#contato" class="whitespace-nowrap hover:text-brand-blue transition-colors py-2">Contato</a>
+                </nav>
+
+                <!-- CTA Principal: Solicitar Orçamento + Botão Menu Mobile -->
+                <div class="flex items-center gap-3 shrink-0">
+                    <a href="#orcamento" class="hidden sm:inline-flex items-center gap-2 whitespace-nowrap px-4 lg:px-5 py-2.5 rounded-xl bg-brand-blue hover:bg-sky-700 text-white font-semibold text-sm shadow-md shadow-sky-900/15 transition-all hover:-translate-y-0.5">
+                        <i data-lucide="file-text" class="w-4 h-4 shrink-0"></i>
+                        <span>Solicitar Orçamento</span>
+                    </a>
+
+                    <button id="mobile-menu-btn" aria-label="Abrir menu de navegação" class="md:hidden p-2.5 rounded-xl text-brand-navy hover:bg-slate-100 transition-colors">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown (Exatamente os mesmos 5 links + Botão Solicitar Orçamento) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-1.5 shadow-xl">
+            <a href="#inicio" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-slate-50 hover:text-brand-blue font-semibold">Início</a>
+            <a href="#servicos" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-slate-50 hover:text-brand-blue font-semibold">Serviços</a>
+            <a href="#beneficios" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-slate-50 hover:text-brand-blue font-semibold">Benefícios</a>
+            <a href="#calculadora" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-slate-50 hover:text-brand-blue font-semibold">Calculadora</a>
+            <a href="#contato" class="mobile-link block px-4 py-3 rounded-xl text-slate-700 hover:bg-slate-50 hover:text-brand-blue font-semibold">Contato</a>
+            <div class="pt-3">
+                <a href="#orcamento" class="mobile-link flex items-center justify-center gap-2 whitespace-nowrap w-full py-3.5 rounded-xl bg-brand-blue text-white font-bold shadow-md">
+                    <i data-lucide="file-text" class="w-4 h-4 shrink-0"></i>
+                    <span>Solicitar Orçamento</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- 2. HERO SECTION (ENGENHARIA TÉRMICA, CHILLERS & SISTEMAS CENTRAIS)    -->
+    <!-- ===================================================================== -->
+    <section id="inicio" class="scroll-mt-24 relative hero-bg pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Coluna Esquerda: Posicionamento Técnico Corporativo (7 cols) -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-ice/10 border border-brand-ice/30 text-xs sm:text-sm font-semibold text-brand-ice">
+                        <span class="w-2 h-2 rounded-full bg-brand-ice animate-pulse"></span>
+                        <span>Fortaleza - CE • Assistência Técnica Especializada</span>
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[50px] leading-[1.12] tracking-tight">
+                        Sistemas Centrais, <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-ice via-sky-300 to-white">Chillers, Contratos PMOC</span> e Refrigeração Comercial & Industrial
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        A <strong>IRC Refrigeração & Climatização®️</strong> oferece engenharia térmica de alta confiabilidade para plantas industriais, empresas, câmaras frias, contêineres refrigerados (Reefer) e sistemas comerciais em Fortaleza e Região Metropolitana.
+                    </p>
+
+                    <!-- CTAs Principais -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#orcamento" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-gradient-to-r from-brand-blue to-sky-500 hover:from-sky-500 hover:to-brand-ice text-white font-bold text-base shadow-xl shadow-sky-950/50 transition-all hover:-translate-y-0.5">
+                            <i data-lucide="file-text" class="w-5 h-5"></i>
+                            <span>Solicitar Orçamento Técnico</span>
+                        </a>
+                        <a href="#calculadora" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-base backdrop-blur-md transition-all">
+                            <i data-lucide="calculator" class="w-5 h-5 text-brand-ice"></i>
+                            <span>Calcular Carga Térmica</span>
+                        </a>
+                    </div>
+
+                    <!-- Selos Técnicos -->
+                    <div class="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-white/10 max-w-xl mx-auto lg:mx-0">
+                        <div class="flex flex-col sm:flex-row items-center lg:items-start gap-2.5">
+                            <div class="w-9 h-9 rounded-xl bg-brand-ice/15 text-brand-ice flex items-center justify-center shrink-0">
+                                <i data-lucide="cpu" class="w-4 h-4"></i>
+                            </div>
+                            <div class="text-center sm:text-left">
+                                <p class="text-xs sm:text-sm font-bold text-white">Chillers & Centrais</p>
+                                <p class="text-[11px] text-slate-400 hidden sm:block">Água gelada e VRF</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row items-center lg:items-start gap-2.5">
+                            <div class="w-9 h-9 rounded-xl bg-brand-ice/15 text-brand-ice flex items-center justify-center shrink-0">
+                                <i data-lucide="clipboard-check" class="w-4 h-4"></i>
+                            </div>
+                            <div class="text-center sm:text-left">
+                                <p class="text-xs sm:text-sm font-bold text-white">Laudos PMOC</p>
+                                <p class="text-[11px] text-slate-400 hidden sm:block">Lei 13.589/2018</p>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row items-center lg:items-start gap-2.5">
+                            <div class="w-9 h-9 rounded-xl bg-brand-ice/15 text-brand-ice flex items-center justify-center shrink-0">
+                                <i data-lucide="container" class="w-4 h-4"></i>
+                            </div>
+                            <div class="text-center sm:text-left">
+                                <p class="text-xs sm:text-sm font-bold text-white">Reefer & Frio</p>
+                                <p class="text-[11px] text-slate-400 hidden sm:block">Contêineres e câmaras</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna Direita: Painel Interativo de Telemetria do Chiller (5 cols) -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="w-full max-w-md glass-panel rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+                        <div class="flex items-center justify-between pb-4 border-b border-white/10">
+                            <div class="flex items-center gap-2.5">
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                                <span class="text-xs font-semibold uppercase tracking-wider text-slate-300">Central Água Gelada • Chiller</span>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-lg bg-brand-ice/15 text-brand-ice text-xs font-bold">
+                                PMOC ATIVO
+                            </span>
+                        </div>
+
+                        <!-- Display Digital de Temperatura Água Gelada -->
+                        <div class="bg-brand-navy/90 border border-brand-ice/20 rounded-2xl p-6 my-5 text-center relative">
+                            <span class="text-xs font-medium uppercase tracking-widest text-slate-400 block mb-1">Setpoint Água Gelada</span>
+                            <div class="flex items-center justify-center gap-4 my-2">
+                                <button id="hero-temp-down" aria-label="Diminuir temperatura da água gelada" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-brand-blue text-white flex items-center justify-center transition-colors">
+                                    <i data-lucide="minus" class="w-4 h-4"></i>
+                                </button>
+                                <div class="font-display font-extrabold text-5xl sm:text-6xl text-white tracking-tight flex items-start">
+                                    <span id="hero-temp-value">6.5</span>
+                                    <span class="text-2xl text-brand-ice mt-2 ml-0.5">°C</span>
+                                </div>
+                                <button id="hero-temp-up" aria-label="Aumentar temperatura da água gelada" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-brand-blue text-white flex items-center justify-center transition-colors">
+                                    <i data-lucide="plus" class="w-4 h-4"></i>
+                                </button>
+                            </div>
+                            <span id="hero-mode-label" class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-ice mt-1">
+                                <i data-lucide="activity" class="w-3.5 h-3.5"></i> Compressor Parafuso • Carga Nominal
+                            </span>
+                        </div>
+
+                        <!-- Métricas Técnicas -->
+                        <div class="grid grid-cols-2 gap-3 text-left">
+                            <div class="bg-white/5 border border-white/10 rounded-2xl p-3.5">
+                                <div class="flex items-center justify-between text-slate-400 mb-1">
+                                    <span class="text-xs">Eficiência Energética</span>
+                                    <i data-lucide="zap" class="w-4 h-4 text-emerald-400"></i>
+                                </div>
+                                <p class="font-display font-bold text-lg text-white">98,4% <span class="text-xs font-normal text-emerald-400">COP Ótimo</span></p>
+                            </div>
+
+                            <div class="bg-white/5 border border-white/10 rounded-2xl p-3.5">
+                                <div class="flex items-center justify-between text-slate-400 mb-1">
+                                    <span class="text-xs">Status do Chiller</span>
+                                    <i data-lucide="shield-check" class="w-4 h-4 text-brand-ice"></i>
+                                </div>
+                                <p class="font-display font-bold text-lg text-white">Operando <span class="text-xs font-normal text-brand-ice">ΔT 5,0°C</span></p>
+                            </div>
+                        </div>
+
+                        <div class="mt-5 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
+                            <span>Parquelândia • Fortaleza - CE</span>
+                            <a href="#calculadora" class="text-brand-ice font-bold hover:underline">Dimensionar Planta →</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. SERVIÇOS (6 ESPECIALIDADES COMERCIAIS, INDUSTRIAIS & PMOC)         -->
+    <!-- ===================================================================== -->
+    <section id="servicos" class="scroll-mt-24 py-20 lg:py-28 bg-brand-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sky-100 text-brand-blue font-bold text-xs uppercase tracking-wider mb-3">
+                    <i data-lucide="layers" class="w-3.5 h-3.5"></i> Nossos Serviços
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy tracking-tight">
+                    Soluções Especializadas em Refrigeração & Climatização
+                </h2>
+                <p class="mt-4 text-slate-600 text-base sm:text-lg">
+                    Atendimento técnico completo para indústrias, estabelecimentos comerciais, logística refrigerada e projetos corporativos.
+                </p>
+            </div>
+
+            <!-- Grid Limpo de 6 Especialidades -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- 1. Sistemas Centrais & Manutenção de Chiller -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 shadow-soft hover:shadow-xl hover:border-brand-blue/40 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-start justify-between gap-4 mb-6">
+                            <div class="w-13 h-13 p-3.5 rounded-2xl bg-brand-navy text-brand-ice group-hover:bg-brand-blue group-hover:text-white flex items-center justify-center transition-colors">
+                                <i data-lucide="cpu" class="w-6 h-6"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-sky-50 text-brand-blue text-xs font-bold">
+                                Água Gelada & VRF
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-brand-navy mb-2.5">
+                            Sistemas Centrais & Manutenção de Chiller
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Inspeções detalhadas de compressores, condensadores, evaporadores, válvulas de expansão e painéis de controle para máxima confiabilidade operacional.
+                        </p>
+                    </div>
+                    <button type="button" onclick="prepararOrcamentoServico('Sistemas Centrais & Chiller')" class="w-full py-3.5 px-5 rounded-xl bg-slate-100 hover:bg-brand-navy text-brand-navy hover:text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        <span>Solicitar Atendimento</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+
+                <!-- 2. Refrigeração Comercial & Armazenamento -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 shadow-soft hover:shadow-xl hover:border-brand-blue/40 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-start justify-between gap-4 mb-6">
+                            <div class="w-13 h-13 p-3.5 rounded-2xl bg-sky-50 text-brand-blue group-hover:bg-brand-blue group-hover:text-white flex items-center justify-center transition-colors">
+                                <i data-lucide="thermometer-snowflake" class="w-6 h-6"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-bold">
+                                Cadeia do Frio
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-brand-navy mb-2.5">
+                            Refrigeração Comercial & Armazenamento
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Atendimento para supermercados, lojas, restaurantes e câmaras frias com controle preciso de temperatura e umidade para conservação de insumos.
+                        </p>
+                    </div>
+                    <button type="button" onclick="prepararOrcamentoServico('Refrigeração Comercial & Armazenamento')" class="w-full py-3.5 px-5 rounded-xl bg-slate-100 hover:bg-brand-navy text-brand-navy hover:text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        <span>Cotar Projeto / Manutenção</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+
+                <!-- 3. Ar-Condicionado Industrial -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 shadow-soft hover:shadow-xl hover:border-brand-blue/40 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-start justify-between gap-4 mb-6">
+                            <div class="w-13 h-13 p-3.5 rounded-2xl bg-sky-50 text-brand-blue group-hover:bg-brand-blue group-hover:text-white flex items-center justify-center transition-colors">
+                                <i data-lucide="factory" class="w-6 h-6"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-bold">
+                                Alta Carga Térmica
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-brand-navy mb-2.5">
+                            Ar-Condicionado Industrial
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Climatização de alta carga térmica e renovação de ar para galpões logísticos, fábricas, indústrias e linhas de produção em regime contínuo.
+                        </p>
+                    </div>
+                    <button type="button" onclick="prepararOrcamentoServico('Ar-Condicionado Industrial')" class="w-full py-3.5 px-5 rounded-xl bg-slate-100 hover:bg-brand-navy text-brand-navy hover:text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        <span>Solicitar Proposta Técnica</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+
+                <!-- 4. Manutenção Preventiva de Contêineres -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 shadow-soft hover:shadow-xl hover:border-brand-blue/40 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-start justify-between gap-4 mb-6">
+                            <div class="w-13 h-13 p-3.5 rounded-2xl bg-sky-50 text-brand-blue group-hover:bg-brand-blue group-hover:text-white flex items-center justify-center transition-colors">
+                                <i data-lucide="container" class="w-6 h-6"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-800 text-xs font-bold">
+                                Unidades Reefer
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-brand-navy mb-2.5">
+                            Manutenção Preventiva de Contêineres
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Manutenção especializada em contêineres refrigerados (Reefer), testes de maquinário, conservação da carga e garantia de continuidade operacional.
+                        </p>
+                    </div>
+                    <button type="button" onclick="prepararOrcamentoServico('Manutenção Preventiva de Contêineres')" class="w-full py-3.5 px-5 rounded-xl bg-slate-100 hover:bg-brand-navy text-brand-navy hover:text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        <span>Atendimento Reefer</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+
+                <!-- 5. Contratos PMOC & Manutenção Preventiva -->
+                <div class="bg-brand-navy text-white rounded-3xl p-7 sm:p-8 border border-slate-800 shadow-soft hover:shadow-xl transition-all group flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -right-8 -bottom-8 w-40 h-40 bg-brand-ice/10 rounded-full blur-2xl pointer-events-none"></div>
+                    <div>
+                        <div class="flex items-start justify-between gap-4 mb-6">
+                            <div class="w-13 h-13 p-3.5 rounded-2xl bg-brand-ice/15 text-brand-ice flex items-center justify-center">
+                                <i data-lucide="file-check-2" class="w-6 h-6"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold border border-emerald-500/30">
+                                Lei 13.589/2018
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                            Contratos PMOC & Manutenção Preventiva
+                        </h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                            Plano de Manutenção, Operação e Controle com limpeza, higienização química, verificação de pressão, relatórios técnicos e conformidade legal.
+                        </p>
+                    </div>
+                    <button type="button" onclick="prepararOrcamentoServico('Contrato PMOC')" class="w-full py-3.5 px-5 rounded-xl bg-brand-blue hover:bg-sky-500 text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2 relative z-10">
+                        <span>Solicitar Contrato PMOC</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+
+                <!-- 6. Ar-Condicionado Comercial & Residencial -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 shadow-soft hover:shadow-xl hover:border-brand-blue/40 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-start justify-between gap-4 mb-6">
+                            <div class="w-13 h-13 p-3.5 rounded-2xl bg-sky-50 text-brand-blue group-hover:bg-brand-blue group-hover:text-white flex items-center justify-center transition-colors">
+                                <i data-lucide="wind" class="w-6 h-6"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-bold">
+                                Split, Multi-Split & Centrais
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-brand-navy mb-2.5">
+                            Ar-Condicionado Comercial & Residencial
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Instalação e manutenção de sistemas Split, Multi-Split, Cassete, Piso-Teto e centrais com infraestrutura em cobre, vácuo digital e garantia.
+                        </p>
+                    </div>
+                    <button type="button" onclick="prepararOrcamentoServico('Ar-Condicionado Comercial & Residencial')" class="w-full py-3.5 px-5 rounded-xl bg-slate-100 hover:bg-brand-navy text-brand-navy hover:text-white font-semibold text-sm transition-colors flex items-center justify-center gap-2">
+                        <span>Agendar Serviço</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. BENEFÍCIOS TÉCNICOS (6 PILARES DE ENGENHARIA & CONFIABILIDADE)     -->
+    <!-- ===================================================================== -->
+    <section id="beneficios" class="scroll-mt-24 py-20 lg:py-28 bg-brand-navy text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-brand-ice/15 text-brand-ice font-bold text-xs uppercase tracking-wider mb-3">
+                    <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Por que escolher a IRC
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight">
+                    Benefícios da Engenharia Térmica IRC
+                </h2>
+                <p class="mt-4 text-slate-300 text-base sm:text-lg">
+                    Segurança operacional, economia de energia e conformidade normativa para manter sua empresa climatizada e produtiva sem interrupções.
+                </p>
+            </div>
+
+            <!-- Grid de 6 Benefícios Técnicos -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Benefício 1 -->
+                <div class="bg-white/5 border border-white/10 rounded-3xl p-7 hover:border-brand-ice/40 hover:bg-white/[0.07] transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-5">
+                        <i data-lucide="trending-down" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                        Eficiência Energética e Redução de Custos
+                    </h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Calibração de rendimento térmico, limpeza de trocadores de calor e ajuste de carga frigorígena que reduzem significativamente o consumo elétrico dos compressores.
+                    </p>
+                </div>
+
+                <!-- Benefício 2 -->
+                <div class="bg-white/5 border border-white/10 rounded-3xl p-7 hover:border-brand-ice/40 hover:bg-white/[0.07] transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-ice/15 text-brand-ice flex items-center justify-center mb-5">
+                        <i data-lucide="clipboard-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                        Conformidade Legal PMOC
+                    </h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Adequação integral à Lei Federal 13.589/2018 e normas da ANVISA com cronograma preventivo, checklists técnicos e documentação pronta para fiscalizações.
+                    </p>
+                </div>
+
+                <!-- Benefício 3 -->
+                <div class="bg-white/5 border border-white/10 rounded-3xl p-7 hover:border-brand-ice/40 hover:bg-white/[0.07] transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-ice/15 text-brand-ice flex items-center justify-center mb-5">
+                        <i data-lucide="activity" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                        Prevenção de Paradas Não Programadas
+                    </h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Diagnóstico preditivo em Chillers, câmaras frias e contêineres Reefer, evitando falhas críticas que comprometem estoques ou processos industriais.
+                    </p>
+                </div>
+
+                <!-- Benefício 4 -->
+                <div class="bg-white/5 border border-white/10 rounded-3xl p-7 hover:border-brand-ice/40 hover:bg-white/[0.07] transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-ice/15 text-brand-ice flex items-center justify-center mb-5">
+                        <i data-lucide="clock-4" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                        Prolongamento da Vida Útil dos Equipamentos
+                    </h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Preservação mecânica e elétrica de compressores, placas eletrônicas e ventiladores, protegendo o patrimônio e adiando investimentos em substituição.
+                    </p>
+                </div>
+
+                <!-- Benefício 5 -->
+                <div class="bg-white/5 border border-white/10 rounded-3xl p-7 hover:border-brand-ice/40 hover:bg-white/[0.07] transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-ice/15 text-brand-ice flex items-center justify-center mb-5">
+                        <i data-lucide="wind" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                        Qualidade do Ar e Conforto Térmico
+                    </h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Higienização profunda contra fungos, bactérias e biofilme, garantindo ambientes saudáveis, climatização uniforme e maior produtividade das equipes.
+                    </p>
+                </div>
+
+                <!-- Benefício 6 -->
+                <div class="bg-white/5 border border-white/10 rounded-3xl p-7 hover:border-brand-ice/40 hover:bg-white/[0.07] transition-all">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-ice/15 text-brand-ice flex items-center justify-center mb-5">
+                        <i data-lucide="award" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                        Equipe Técnica Especializada em Fortaleza
+                    </h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Base estratégica na Parquelândia com técnicos capacitados, instrumentação digital calibrada e atendimento ágil em Fortaleza e Região Metropolitana.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Banner Inferior de Chamada para Orçamento -->
+            <div class="mt-12 glass-panel rounded-3xl p-7 sm:p-8 flex flex-col lg:flex-row items-center justify-between gap-6">
+                <div class="text-center lg:text-left">
+                    <h3 class="font-display font-bold text-xl sm:text-2xl text-white">
+                        Precisa de manutenção preventiva, contrato PMOC ou projeto sob medida?
+                    </h3>
+                    <p class="text-sm text-slate-300 mt-1">
+                        Solicite uma visita técnica ou simule agora mesmo a carga térmica do seu ambiente.
+                    </p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full sm:w-auto">
+                    <a href="#calculadora" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm text-center transition-colors">
+                        Ir para Calculadora
+                    </a>
+                    <a href="#orcamento" class="px-6 py-3.5 rounded-xl bg-brand-blue hover:bg-sky-500 text-white font-bold text-sm text-center shadow-lg transition-colors">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. CALCULADORA TÉRMICA INTERATIVA (BTUs/h & TR)                       -->
+    <!-- ===================================================================== -->
+    <section id="calculadora" class="scroll-mt-24 py-20 lg:py-28 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-10">
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sky-100 text-brand-blue font-bold text-xs uppercase tracking-wider mb-3">
+                    <i data-lucide="calculator" class="w-3.5 h-3.5"></i> Dimensionamento Térmico
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy tracking-tight">
+                    Calculadora Térmica (BTUs/h & TR)
+                </h2>
+                <p class="mt-4 text-slate-600 text-base sm:text-lg">
+                    Estime a capacidade ideal em <strong>BTUs/h</strong> e <strong>TR (Toneladas de Refrigeração)</strong> para plantas comerciais, industriais ou ambientes residenciais.
+                </p>
+            </div>
+
+            <!-- Toggle: Comercial / Industrial vs Residencial -->
+            <div class="flex justify-center mb-8">
+                <div class="inline-flex p-1.5 rounded-2xl bg-slate-100 border border-slate-200">
+                    <button type="button" id="toggle-comercial" onclick="alternarPerfilCalculadora('comercial')" class="px-5 sm:px-6 py-2.5 rounded-xl bg-brand-navy text-white font-display font-bold text-xs sm:text-sm shadow-sm transition-all flex items-center gap-2">
+                        <i data-lucide="building-2" class="w-4 h-4 text-brand-ice"></i>
+                        <span>Comercial / Industrial</span>
+                    </button>
+                    <button type="button" id="toggle-residencial" onclick="alternarPerfilCalculadora('residencial')" class="px-5 sm:px-6 py-2.5 rounded-xl text-slate-600 hover:text-brand-navy font-display font-bold text-xs sm:text-sm transition-all flex items-center gap-2">
+                        <i data-lucide="home" class="w-4 h-4"></i>
+                        <span>Residencial</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Container Principal da Calculadora -->
+            <div class="bg-brand-surface rounded-[2rem] border border-slate-200/80 shadow-xl p-6 sm:p-10 lg:p-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    
+                    <!-- Controles de Entrada (7 colunas) -->
+                    <div class="lg:col-span-7 space-y-6">
+                        
+                        <!-- 1. Área do Ambiente (m²) -->
+                        <div class="bg-white p-5 sm:p-6 rounded-2xl border border-slate-200/70 shadow-sm">
+                            <div class="flex items-center justify-between gap-4 mb-4">
+                                <label for="area-input" class="font-display font-bold text-brand-navy text-base flex items-center gap-2">
+                                    <i data-lucide="maximize-2" class="w-4 h-4 text-brand-blue"></i>
+                                    <span>Área do Ambiente (m²)</span>
+                                </label>
+                                <div class="flex items-center gap-1.5 bg-sky-50 border border-sky-200 rounded-xl px-3 py-1.5">
+                                    <input type="number" id="area-input" min="6" max="1000" value="50" class="w-16 bg-transparent font-display font-extrabold text-lg text-brand-blue text-right focus:outline-none">
+                                    <span class="text-sm font-bold text-slate-500">m²</span>
+                                </div>
+                            </div>
+                            <input type="range" id="area-slider" min="6" max="300" value="50" class="btu-slider">
+                            <div class="flex justify-between text-xs text-slate-400 font-medium mt-2">
+                                <span>6 m²</span>
+                                <span>150 m²</span>
+                                <span>300+ m²</span>
+                            </div>
+                        </div>
+
+                        <!-- 2. Pé-Direito & Incidência Solar -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Pé-Direito -->
+                            <div class="bg-white p-5 rounded-2xl border border-slate-200/70 shadow-sm">
+                                <span class="font-display font-bold text-brand-navy text-sm flex items-center gap-2 mb-1">
+                                    <i data-lucide="arrow-up-down" class="w-4 h-4 text-brand-blue"></i>
+                                    <span>Pé-Direito (Altura)</span>
+                                </span>
+                                <p class="text-xs text-slate-500 mb-3">Altura do piso ao teto/forro</p>
+                                <div class="grid grid-cols-4 gap-1.5">
+                                    <button type="button" onclick="selecionarPeDireito(2.7)" id="pd-btn-27" class="pd-option py-2 px-1 rounded-xl border-2 border-slate-200 bg-white text-slate-600 font-bold text-xs text-center transition-all">
+                                        2.7m
+                                    </button>
+                                    <button type="button" onclick="selecionarPeDireito(3.0)" id="pd-btn-30" class="pd-option py-2 px-1 rounded-xl border-2 border-brand-blue bg-sky-50 text-brand-blue font-bold text-xs text-center transition-all">
+                                        3.0m
+                                    </button>
+                                    <button type="button" onclick="selecionarPeDireito(4.0)" id="pd-btn-40" class="pd-option py-2 px-1 rounded-xl border-2 border-slate-200 bg-white text-slate-600 font-bold text-xs text-center transition-all">
+                                        4.0m
+                                    </button>
+                                    <button type="button" onclick="selecionarPeDireito(5.0)" id="pd-btn-50" class="pd-option py-2 px-1 rounded-xl border-2 border-slate-200 bg-white text-slate-600 font-bold text-xs text-center transition-all">
+                                        5.0m+
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Incidência Solar -->
+                            <div class="bg-white p-5 rounded-2xl border border-slate-200/70 shadow-sm">
+                                <span class="font-display font-bold text-brand-navy text-sm flex items-center gap-2 mb-1">
+                                    <i data-lucide="sun" class="w-4 h-4 text-amber-500"></i>
+                                    <span>Incidência Solar</span>
+                                </span>
+                                <p class="text-xs text-slate-500 mb-3">Exposição térmica do local</p>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <button type="button" id="sol-sombra-btn" onclick="selecionarSol('sombra')" class="py-2 px-2.5 rounded-xl border-2 border-brand-blue bg-sky-50 text-brand-blue font-bold text-xs text-center transition-all">
+                                        Manhã / Sombra<br><span class="text-[10px] font-normal">(600 BTU/m²)</span>
+                                    </button>
+                                    <button type="button" id="sol-forte-btn" onclick="selecionarSol('forte')" class="py-2 px-2.5 rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:border-slate-300 font-bold text-xs text-center transition-all">
+                                        Tarde / Intensa<br><span class="text-[10px] font-normal">(800 BTU/m²)</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3. Pessoas & Equipamentos -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Pessoas -->
+                            <div class="bg-white p-5 rounded-2xl border border-slate-200/70 shadow-sm">
+                                <span class="font-display font-bold text-brand-navy text-sm flex items-center gap-2 mb-1">
+                                    <i data-lucide="users" class="w-4 h-4 text-brand-blue"></i>
+                                    <span>Número de Pessoas</span>
+                                </span>
+                                <p class="text-xs text-slate-500 mb-3">Ocupação média no ambiente</p>
+                                <div class="flex items-center justify-between bg-slate-50 rounded-xl p-2 border border-slate-200">
+                                    <button type="button" onclick="ajustarQuantidade('pessoas', -1)" aria-label="Diminuir pessoas" class="w-10 h-10 rounded-lg bg-white hover:bg-brand-blue hover:text-white text-brand-navy font-bold shadow-sm transition-colors flex items-center justify-center">
+                                        <i data-lucide="minus" class="w-4 h-4"></i>
+                                    </button>
+                                    <span id="pessoas-val" class="font-display font-extrabold text-xl text-brand-navy">6</span>
+                                    <button type="button" onclick="ajustarQuantidade('pessoas', 1)" aria-label="Aumentar pessoas" class="w-10 h-10 rounded-lg bg-white hover:bg-brand-blue hover:text-white text-brand-navy font-bold shadow-sm transition-colors flex items-center justify-center">
+                                        <i data-lucide="plus" class="w-4 h-4"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Equipamentos / Eletrônicos -->
+                            <div class="bg-white p-5 rounded-2xl border border-slate-200/70 shadow-sm">
+                                <span class="font-display font-bold text-brand-navy text-sm flex items-center gap-2 mb-1">
+                                    <i data-lucide="monitor-speaker" class="w-4 h-4 text-brand-blue"></i>
+                                    <span>Equipamentos / Eletrônicos</span>
+                                </span>
+                                <p class="text-xs text-slate-500 mb-3">Computadores, máquinas, iluminação</p>
+                                <div class="flex items-center justify-between bg-slate-50 rounded-xl p-2 border border-slate-200">
+                                    <button type="button" onclick="ajustarQuantidade('equipamentos', -1)" aria-label="Diminuir equipamentos" class="w-10 h-10 rounded-lg bg-white hover:bg-brand-blue hover:text-white text-brand-navy font-bold shadow-sm transition-colors flex items-center justify-center">
+                                        <i data-lucide="minus" class="w-4 h-4"></i>
+                                    </button>
+                                    <span id="equipamentos-val" class="font-display font-extrabold text-xl text-brand-navy">4</span>
+                                    <button type="button" onclick="ajustarQuantidade('equipamentos', 1)" aria-label="Aumentar equipamentos" class="w-10 h-10 rounded-lg bg-white hover:bg-brand-blue hover:text-white text-brand-navy font-bold shadow-sm transition-colors flex items-center justify-center">
+                                        <i data-lucide="plus" class="w-4 h-4"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Painel de Resultado Instantâneo (5 colunas) -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-gradient-to-br from-brand-navy via-brand-navyLight to-slate-900 text-white rounded-3xl p-7 sm:p-9 shadow-2xl border border-brand-ice/20 relative overflow-hidden">
+                            <div class="absolute top-0 right-0 w-40 h-40 bg-brand-ice/15 rounded-full blur-3xl pointer-events-none"></div>
+                            
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-bold uppercase tracking-widest text-brand-ice">Capacidade Recomendada</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-white/10 text-[11px] font-medium text-slate-300" id="carga-exata-badge">
+                                    Carga: 38.933 BTU/h
+                                </span>
+                            </div>
+
+                            <!-- BTUs/h e TR em Destaque -->
+                            <div class="grid grid-cols-12 gap-3 items-center my-4 pb-5 border-b border-white/10">
+                                <div class="col-span-7">
+                                    <div class="flex items-baseline gap-1.5">
+                                        <span id="resultado-btu-val" class="font-display font-extrabold text-4xl sm:text-5xl text-white tracking-tight">48.000</span>
+                                        <span class="font-display font-bold text-base text-brand-ice">BTU/h</span>
+                                    </div>
+                                    <p class="text-[11px] text-slate-400 mt-1">Capacidade comercial padrão</p>
+                                </div>
+                                <div class="col-span-5 bg-brand-ice/15 border border-brand-ice/30 rounded-2xl p-3 text-center">
+                                    <span class="text-[10px] font-bold uppercase tracking-wider text-brand-ice block">Equivalência</span>
+                                    <span id="resultado-tr-val" class="font-display font-extrabold text-2xl sm:text-3xl text-white">4,0</span>
+                                    <span class="text-xs font-bold text-brand-ice">TR</span>
+                                </div>
+                            </div>
+
+                            <!-- Sistema Recomendado -->
+                            <div class="bg-white/10 border border-white/15 rounded-2xl p-4 my-5 backdrop-blur-sm">
+                                <div class="flex items-start gap-3">
+                                    <div class="w-9 h-9 rounded-xl bg-brand-blue/30 text-brand-ice flex items-center justify-center shrink-0 mt-0.5">
+                                        <i data-lucide="cpu" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs font-bold text-brand-ice uppercase tracking-wide">Sistema Recomendado</p>
+                                        <p id="sistema-recomendado-titulo" class="text-sm font-bold text-white mt-0.5">
+                                            Split Piso-Teto ou Cassete 48.000 BTUs (4,0 TR)
+                                        </p>
+                                        <p id="sistema-recomendado-desc" class="text-xs text-slate-300 mt-1">
+                                            Ideal para ambientes comerciais e corporativos com alta vazão de ar.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Resumo dos Parâmetros -->
+                            <div id="resumo-parametros-tags" class="text-xs text-slate-300 mb-6 flex flex-wrap gap-2">
+                                <span class="px-2.5 py-1 rounded-md bg-white/10">Comercial/Industrial</span>
+                                <span class="px-2.5 py-1 rounded-md bg-white/10">50 m²</span>
+                                <span class="px-2.5 py-1 rounded-md bg-white/10">Pé-direito 3.0m</span>
+                            </div>
+
+                            <!-- Botão: Transferir Dimensionamento para Orçamento -->
+                            <button type="button" onclick="usarDimensionamentoNoOrcamento()" class="w-full py-4 px-5 rounded-2xl bg-brand-blue hover:bg-sky-500 text-white font-bold text-sm sm:text-base shadow-lg shadow-sky-950/50 transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                                <i data-lucide="arrow-down-circle" class="w-5 h-5"></i>
+                                <span>Usar este dimensionamento no Orçamento</span>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. SEÇÃO DIVIDIDA: CONTATO, ORÇAMENTO & GOOGLE MAPS OFICIAL           -->
+    <!-- ===================================================================== -->
+    <section id="contato" class="scroll-mt-24 py-20 lg:py-28 bg-brand-surface border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+                
+                <!-- Coluna Esquerda: Formulário Interativo de Solicitação de Orçamento (6 cols) -->
+                <div id="orcamento" class="scroll-mt-28 lg:col-span-6">
+                    <div class="bg-white rounded-3xl p-7 sm:p-10 border border-slate-200/80 shadow-xl h-full flex flex-col justify-between">
+                        <div>
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-50 text-brand-blue font-bold text-xs mb-4">
+                                <i data-lucide="file-text" class="w-3.5 h-3.5"></i> Atendimento Técnico & Comercial
+                            </div>
+                            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-brand-navy">
+                                Solicitar Orçamento
+                            </h2>
+                            <p class="text-sm text-slate-600 mt-2 mb-6">
+                                Preencha os dados da sua demanda e envie diretamente para nossa equipe técnica no WhatsApp <strong>(85) 99778-5289</strong>.
+                            </p>
+
+                            <form id="orcamento-form" class="space-y-4">
+                                <div>
+                                    <label for="orcamento-nome" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Nome / Empresa *</label>
+                                    <input type="text" id="orcamento-nome" required placeholder="Ex: João Silva / Indústria Ceará LTDA" class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-blue focus:bg-white focus:outline-none text-sm transition-colors">
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="orcamento-telefone" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">WhatsApp / Telefone *</label>
+                                        <input type="tel" id="orcamento-telefone" required placeholder="(85) 99999-9999" class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-blue focus:bg-white focus:outline-none text-sm transition-colors">
+                                    </div>
+                                    <div>
+                                        <label for="orcamento-demanda" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Tipo de Serviço *</label>
+                                        <select id="orcamento-demanda" class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-blue focus:bg-white focus:outline-none text-sm transition-colors">
+                                            <option value="Sistemas Centrais & Chiller">Sistemas Centrais & Chiller</option>
+                                            <option value="Contrato PMOC">Contrato PMOC</option>
+                                            <option value="Refrigeração Comercial & Armazenamento">Refrigeração Comercial & Armazenamento</option>
+                                            <option value="Ar-Condicionado Industrial">Ar-Condicionado Industrial</option>
+                                            <option value="Manutenção Preventiva de Contêineres">Manutenção Preventiva de Contêineres</option>
+                                            <option value="Ar-Condicionado Comercial & Residencial">Ar-Condicionado Comercial & Residencial</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="orcamento-capacidade" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Capacidade Estimada (Opcional / Calculadora)</label>
+                                    <input type="text" id="orcamento-capacidade" placeholder="Ex: 48.000 BTU/h (4,0 TR) ou Chiller 50 TR" class="w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-blue focus:bg-white focus:outline-none text-sm transition-colors">
+                                </div>
+
+                                <div>
+                                    <label for="orcamento-mensagem" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Mensagem / Detalhes Técnicos</label>
+                                    <textarea id="orcamento-mensagem" rows="4" placeholder="Informe a quantidade de equipamentos, tipo de sistema, bairro em Fortaleza ou necessidade de visita técnica..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-blue focus:bg-white focus:outline-none text-sm transition-colors"></textarea>
+                                </div>
+
+                                <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-base shadow-lg shadow-emerald-900/20 transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2.5 mt-2">
+                                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                                    <span>Enviar Orçamento via WhatsApp</span>
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Mensagem de confirmação visual -->
+                        <div id="orcamento-feedback" class="hidden mt-5 p-4 rounded-xl bg-sky-50 border border-sky-200 text-brand-navy text-xs">
+                            <p class="font-bold text-brand-blue mb-1"><i data-lucide="check-circle-2" class="w-4 h-4 inline mr-1"></i> Solicitação pronta!</p>
+                            <p id="orcamento-feedback-texto" class="text-slate-600"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna Direita: Dados de Contato & Google Maps Incorporado (6 cols) -->
+                <div class="lg:col-span-6 flex flex-col justify-between space-y-6">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sky-100 text-brand-blue font-bold text-xs uppercase tracking-wider mb-3">
+                            <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Unidade Fortaleza - CE
+                        </span>
+                        <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-brand-navy tracking-tight">
+                            Contato & Localização
+                        </h3>
+                        <p class="mt-2 text-slate-600 text-sm sm:text-base">
+                            Nossa base técnica na Parquelândia garante deslocamento ágil para toda Fortaleza e Região Metropolitana.
+                        </p>
+                    </div>
+
+                    <!-- Card Oficial de Contato -->
+                    <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-soft space-y-5">
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-2xl bg-sky-50 text-brand-blue flex items-center justify-center shrink-0">
+                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-brand-navy text-base">IRC Refrigeração & Climatização®️</h4>
+                                <p class="text-sm font-medium text-slate-700 mt-0.5">Rua 2 de Outubro, 23 • Parquelândia, Fortaleza - CE</p>
+                                <p class="text-xs text-slate-400 mt-1">Assistência Técnica Especializada</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 pt-4 border-t border-slate-100">
+                            <div class="w-11 h-11 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="phone-call" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-brand-navy text-sm">Telefone / WhatsApp</h4>
+                                <a href="https://wa.me/5585997785289" target="_blank" rel="noopener noreferrer" class="text-base font-display font-extrabold text-emerald-600 hover:underline mt-0.5 inline-block">
+                                    (85) 99778-5289
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                            <a href="https://www.google.com/maps/place/IRC+Refrigera%C3%A7%C3%A3o+%26+Climatiza%C3%A7%C3%A3o+Assist%C3%AAncia+T%C3%A9cnica+Especializada/@-3.7358308,-38.5603609,17z/data=!3m1!4b1!4m6!3m5!1s0x7c74d9a896ce015:0x15c3b9f3bbc83dba!8m2!3d-3.7358362!4d-38.557786!16s%2Fg%2F11f4plx205?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-xl bg-brand-navy hover:bg-brand-blue text-white font-semibold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2">
+                                <i data-lucide="navigation" class="w-4 h-4"></i>
+                                <span>Abrir no Google Maps</span>
+                            </a>
+                            <a href="https://www.instagram.com/ircrefrigeracao/" target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-brand-navy font-semibold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2">
+                                <i data-lucide="instagram" class="w-4 h-4 text-pink-600"></i>
+                                <span>@ircrefrigeracao</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Google Maps Incorporado nas Coordenadas Exatas (-3.7358362, -38.557786) -->
+                    <div class="w-full h-72 sm:h-80 rounded-3xl overflow-hidden border border-slate-200 shadow-soft bg-slate-200">
+                        <iframe 
+                            title="Localização IRC Refrigeração & Climatização Assistência Técnica Especializada - Fortaleza CE"
+                            src="https://maps.google.com/maps?q=-3.7358362,-38.557786&hl=pt-BR&z=17&output=embed"
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. FOOTER CORPORATIVO                                                 -->
+    <!-- ===================================================================== -->
+    <footer class="bg-brand-navy text-slate-400 pt-16 pb-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- Logo SVG & Descrição -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-blue to-brand-ice flex items-center justify-center text-white">
+                            <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="12" y1="2" x2="12" y2="22"></line>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+                                <line x1="19.07" y1="4.93" x2="4.93" y2="19.07"></line>
+                                <polyline points="9 5 12 8 15 5"></polyline>
+                                <polyline points="15 19 12 16 9 19"></polyline>
+                                <polyline points="5 9 8 12 5 15"></polyline>
+                                <polyline points="19 15 16 12 19 9"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="font-display font-extrabold text-lg text-white block leading-none">
+                                IRC <span class="text-brand-ice">Refrigeração</span>
+                            </span>
+                            <span class="text-[11px] font-semibold text-slate-400 tracking-wider uppercase block mt-1">
+                                & Climatização®️
+                            </span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Engenharia térmica, sistemas centrais, Chillers, contratos PMOC, refrigeração comercial/industrial e manutenção de contêineres refrigerados em Fortaleza - CE.
+                    </p>
+                </div>
+                <!-- Navegação Rápida (Exatamente os 5 links principais + Orçamento) -->
+                <div class="md:col-span-3">
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Navegação</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#inicio" class="hover:text-brand-ice transition-colors">Início</a></li>
+                        <li><a href="#servicos" class="hover:text-brand-ice transition-colors">Serviços</a></li>
+                        <li><a href="#beneficios" class="hover:text-brand-ice transition-colors">Benefícios</a></li>
+                        <li><a href="#calculadora" class="hover:text-brand-ice transition-colors">Calculadora</a></li>
+                        <li><a href="#contato" class="hover:text-brand-ice transition-colors">Contato</a></li>
+                        <li><a href="#orcamento" class="hover:text-brand-ice transition-colors font-semibold text-brand-ice">Solicitar Orçamento</a></li>
+                    </ul>
+                </div>
+
+                <!-- Unidade & Contato -->
+                <div class="md:col-span-4">
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Contato & Endereço</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-brand-ice shrink-0 mt-1"></i>
+                            <span>Rua 2 de Outubro, 23 • Parquelândia, Fortaleza - CE</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="phone" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+                            <a href="https://wa.me/5585997785289" target="_blank" rel="noopener noreferrer" class="text-white font-semibold hover:text-brand-ice transition-colors">
+                                (85) 99778-5289
+                            </a>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="instagram" class="w-4 h-4 text-pink-400 shrink-0"></i>
+                            <a href="https://www.instagram.com/ircrefrigeracao/" target="_blank" rel="noopener noreferrer" class="hover:text-brand-ice transition-colors">
+                                @ircrefrigeracao
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>© <span id="current-year"></span> IRC Refrigeração & Climatização®️. Todos os direitos reservados.</p>
+                <p>Parquelândia • Fortaleza - CE</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- BOTÃO FLUTUANTE WHATSAPP ((85) 99778-5289)                            -->
+    <!-- ===================================================================== -->
+    <a href="https://wa.me/5585997785289?text=Ol%C3%A1%2C%20IRC%20Refrigera%C3%A7%C3%A3o%20%26%20Climatiza%C3%A7%C3%A3o!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" aria-label="Falar com a IRC Refrigeração no WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white shadow-2xl flex items-center justify-center transition-transform hover:scale-110 whatsapp-pulse">
+        <i data-lucide="message-circle" class="w-7 h-7 sm:w-8 sm:h-8"></i>
+    </a>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT: INTERATIVIDADE, CALCULADORA BTUs/TR & WHATSAPP            -->
+    <!-- ===================================================================== -->
+    <script>
+        lucide.createIcons();
+
+        const WHATSAPP_IRC = "5585997785289";
+
+        function abrirWhatsAppIRC(mensagem) {
+            const url = `https://wa.me/${WHATSAPP_IRC}?text=${encodeURIComponent(mensagem)}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+        }
+
+        // 1. Menu Mobile & Ano Atual
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. Painel de Telemetria do Chiller no Hero
+        let aguaGeladaTemp = 6.5;
+        const heroTempValue = document.getElementById('hero-temp-value');
+        const heroModeLabel = document.getElementById('hero-mode-label');
+
+        function atualizarDisplayChiller() {
+            heroTempValue.textContent = aguaGeladaTemp.toFixed(1);
+            if (aguaGeladaTemp <= 6.0) {
+                heroModeLabel.innerHTML = `<i data-lucide="zap" class="w-3.5 h-3.5"></i> Compressor Parafuso • Carga Plena 100%`;
+            } else if (aguaGeladaTemp <= 7.5) {
+                heroModeLabel.innerHTML = `<i data-lucide="activity" class="w-3.5 h-3.5"></i> Compressor Parafuso • Carga Nominal`;
+            } else {
+                heroModeLabel.innerHTML = `<i data-lucide="leaf" class="w-3.5 h-3.5"></i> Modulação Inverter • Economia de Energia`;
+            }
+            lucide.createIcons();
+        }
+
+        document.getElementById('hero-temp-down').addEventListener('click', () => {
+            if (aguaGeladaTemp > 5.0) {
+                aguaGeladaTemp = Math.round((aguaGeladaTemp - 0.5) * 10) / 10;
+                atualizarDisplayChiller();
+            }
+        });
+
+        document.getElementById('hero-temp-up').addEventListener('click', () => {
+            if (aguaGeladaTemp < 10.0) {
+                aguaGeladaTemp = Math.round((aguaGeladaTemp + 0.5) * 10) / 10;
+                atualizarDisplayChiller();
+            }
+        });
+
+        // ===================================================================
+        // 3. CALCULADORA TÉRMICA (BTUs/h & TR)
+        // ===================================================================
+        const calcState = {
+            perfil: 'comercial',
+            area: 50,
+            peDireito: 3.0,
+            sol: 'sombra',
+            pessoas: 6,
+            equipamentos: 4,
+            btuFinal: 48000,
+            trFinal: 4.0
+        };
+
+        const CAPACIDADES_PADRAO = [
+            9000, 12000, 18000, 24000, 30000, 36000, 48000, 60000,
+            80000, 90000, 120000, 150000, 180000, 240000, 300000, 360000, 480000, 600000
+        ];
+
+        const areaSlider = document.getElementById('area-slider');
+        const areaInput = document.getElementById('area-input');
+
+        areaSlider.addEventListener('input', (e) => {
+            calcState.area = parseInt(e.target.value, 10) || 6;
+            areaInput.value = calcState.area;
+            calcularCargaTermica();
+        });
+
+        areaInput.addEventListener('input', (e) => {
+            let val = parseInt(e.target.value, 10);
+            if (isNaN(val)) return;
+            val = Math.max(6, Math.min(1000, val));
+            calcState.area = val;
+            areaSlider.value = Math.min(300, val);
+            calcularCargaTermica();
+        });
+
+        function alternarPerfilCalculadora(perfil) {
+            calcState.perfil = perfil;
+            const btnCom = document.getElementById('toggle-comercial');
+            const btnRes = document.getElementById('toggle-residencial');
+
+            if (perfil === 'comercial') {
+                btnCom.className = "px-5 sm:px-6 py-2.5 rounded-xl bg-brand-navy text-white font-display font-bold text-xs sm:text-sm shadow-sm transition-all flex items-center gap-2";
+                btnRes.className = "px-5 sm:px-6 py-2.5 rounded-xl text-slate-600 hover:text-brand-navy font-display font-bold text-xs sm:text-sm transition-all flex items-center gap-2";
+                calcState.area = 50;
+                areaInput.value = 50;
+                areaSlider.value = 50;
+                calcState.pessoas = 6;
+                calcState.equipamentos = 4;
+                document.getElementById('pessoas-val').textContent = 6;
+                document.getElementById('equipamentos-val').textContent = 4;
+                selecionarPeDireito(3.0);
+            } else {
+                btnRes.className = "px-5 sm:px-6 py-2.5 rounded-xl bg-brand-navy text-white font-display font-bold text-xs sm:text-sm shadow-sm transition-all flex items-center gap-2";
+                btnCom.className = "px-5 sm:px-6 py-2.5 rounded-xl text-slate-600 hover:text-brand-navy font-display font-bold text-xs sm:text-sm transition-all flex items-center gap-2";
+                calcState.area = 18;
+                areaInput.value = 18;
+                areaSlider.value = 18;
+                calcState.pessoas = 2;
+                calcState.equipamentos = 1;
+                document.getElementById('pessoas-val').textContent = 2;
+                document.getElementById('equipamentos-val').textContent = 1;
+                selecionarPeDireito(2.7);
+            }
+            calcularCargaTermica();
+        }
+
+        function selecionarPeDireito(altura) {
+            calcState.peDireito = altura;
+            document.querySelectorAll('.pd-option').forEach(btn => {
+                btn.className = "pd-option py-2 px-1 rounded-xl border-2 border-slate-200 bg-white text-slate-600 font-bold text-xs text-center transition-all";
+            });
+            const mapId = { 2.7: 'pd-btn-27', 3.0: 'pd-btn-30', 4.0: 'pd-btn-40', 5.0: 'pd-btn-50' };
+            document.getElementById(mapId[altura]).className = "pd-option py-2 px-1 rounded-xl border-2 border-brand-blue bg-sky-50 text-brand-blue font-bold text-xs text-center transition-all";
+            calcularCargaTermica();
+        }
+
+        function selecionarSol(tipo) {
+            calcState.sol = tipo;
+            const btnSombra = document.getElementById('sol-sombra-btn');
+            const btnForte = document.getElementById('sol-forte-btn');
+            if (tipo === 'sombra') {
+                btnSombra.className = "py-2 px-2.5 rounded-xl border-2 border-brand-blue bg-sky-50 text-brand-blue font-bold text-xs text-center transition-all";
+                btnForte.className = "py-2 px-2.5 rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:border-slate-300 font-bold text-xs text-center transition-all";
+            } else {
+                btnForte.className = "py-2 px-2.5 rounded-xl border-2 border-brand-blue bg-sky-50 text-brand-blue font-bold text-xs text-center transition-all";
+                btnSombra.className = "py-2 px-2.5 rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:border-slate-300 font-bold text-xs text-center transition-all";
+            }
+            calcularCargaTermica();
+        }
+
+        function ajustarQuantidade(campo, delta) {
+            if (campo === 'pessoas') {
+                calcState.pessoas = Math.max(1, Math.min(200, calcState.pessoas + delta));
+                document.getElementById('pessoas-val').textContent = calcState.pessoas;
+            } else {
+                calcState.equipamentos = Math.max(0, Math.min(150, calcState.equipamentos + delta));
+                document.getElementById('equipamentos-val').textContent = calcState.equipamentos;
+            }
+            calcularCargaTermica();
+        }
+
+        function calcularCargaTermica() {
+            const fatorSolar = calcState.sol === 'forte' ? 800 : 600;
+            const fatorVolumetrico = calcState.peDireito / 2.7;
+            const pessoasAdicionais = Math.max(0, calcState.pessoas - 1);
+
+            const cargaArea = calcState.area * fatorSolar * fatorVolumetrico;
+            const cargaPessoas = pessoasAdicionais * 600;
+            const cargaEquip = calcState.equipamentos * 650;
+
+            const cargaBruta = Math.round(cargaArea + cargaPessoas + cargaEquip);
+
+            let btuRecomendado = CAPACIDADES_PADRAO.find(c => c >= cargaBruta);
+            if (!btuRecomendado) {
+                btuRecomendado = Math.ceil(cargaBruta / 12000) * 12000;
+            }
+
+            const trRecomendado = btuRecomendado / 12000;
+            calcState.btuFinal = btuRecomendado;
+            calcState.trFinal = trRecomendado;
+
+            document.getElementById('resultado-btu-val').textContent = btuRecomendado.toLocaleString('pt-BR');
+            document.getElementById('resultado-tr-val').textContent = trRecomendado.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+            document.getElementById('carga-exata-badge').textContent = `Carga: ${cargaBruta.toLocaleString('pt-BR')} BTU/h`;
+
+            let tituloSistema = "";
+            let descSistema = "";
+            if (btuRecomendado <= 24000) {
+                tituloSistema = `Split Hi-Wall Inverter ${btuRecomendado.toLocaleString('pt-BR')} BTUs (${trRecomendado.toFixed(1).replace('.', ',')} TR)`;
+                descSistema = "Climatização eficiente e silenciosa para salas comerciais, consultórios e dormitórios.";
+            } else if (btuRecomendado <= 60000) {
+                tituloSistema = `Split Piso-Teto ou Cassete ${btuRecomendado.toLocaleString('pt-BR')} BTUs (${trRecomendado.toFixed(1).replace('.', ',')} TR)`;
+                descSistema = "Ideal para ambientes comerciais e corporativos com alta vazão de ar.";
+            } else if (btuRecomendado <= 180000) {
+                tituloSistema = `Sistema Multi-VRF ou Splitão Dutado (${trRecomendado.toFixed(1).replace('.', ',')} TR)`;
+                descSistema = "Indicado para galpões, lojas de grande porte e pavimentos corporativos.";
+            } else {
+                tituloSistema = `Sistema Central / Chiller (${trRecomendado.toFixed(1).replace('.', ',')} TR)`;
+                descSistema = "Planta central de água gelada ou VRF industrial com automação e contrato PMOC.";
+            }
+
+            document.getElementById('sistema-recomendado-titulo').textContent = tituloSistema;
+            document.getElementById('sistema-recomendado-desc').textContent = descSistema;
+
+            const perfilTxt = calcState.perfil === 'comercial' ? 'Comercial/Industrial' : 'Residencial';
+            const solTxt = calcState.sol === 'forte' ? 'Sol Intenso' : 'Sombra/Manhã';
+            document.getElementById('resumo-parametros-tags').innerHTML = `
+                <span class="px-2.5 py-1 rounded-md bg-white/10">${perfilTxt}</span>
+                <span class="px-2.5 py-1 rounded-md bg-white/10">${calcState.area} m²</span>
+                <span class="px-2.5 py-1 rounded-md bg-white/10">Pé-direito ${calcState.peDireito.toFixed(1)}m</span>
+                <span class="px-2.5 py-1 rounded-md bg-white/10">${calcState.pessoas} pessoas</span>
+                <span class="px-2.5 py-1 rounded-md bg-white/10">${solTxt}</span>
+            `;
+        }
+
+        calcularCargaTermica();
+
+        // 4. Integração Calculadora / Serviços -> Formulário de Orçamento
+        function prepararOrcamentoServico(demanda) {
+            const selectDemanda = document.getElementById('orcamento-demanda');
+            for (let i = 0; i < selectDemanda.options.length; i++) {
+                if (selectDemanda.options[i].value === demanda) {
+                    selectDemanda.selectedIndex = i;
+                    break;
+                }
+            }
+            document.getElementById('orcamento').scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('orcamento-nome').focus();
+        }
+
+        function usarDimensionamentoNoOrcamento() {
+            const btuFmt = calcState.btuFinal.toLocaleString('pt-BR');
+            const trFmt = calcState.trFinal.toFixed(1).replace('.', ',');
+            const perfilTxt = calcState.perfil === 'comercial' ? 'Comercial/Industrial' : 'Residencial';
+            const solTxt = calcState.sol === 'forte' ? 'Tarde / Intensa' : 'Manhã / Sombra';
+
+            document.getElementById('orcamento-capacidade').value = `${btuFmt} BTU/h (${trFmt} TR)`;
+            document.getElementById('orcamento-mensagem').value = `Dimensionamento via Calculadora (${perfilTxt}): Área de ${calcState.area} m², pé-direito ${calcState.peDireito.toFixed(1)}m, ${calcState.pessoas} pessoas, ${calcState.equipamentos} equipamentos e incidência solar ${solTxt}.`;
+
+            const demandaSugerida = calcState.btuFinal > 180000
+                ? 'Sistemas Centrais & Chiller'
+                : (calcState.perfil === 'comercial' ? 'Refrigeração Comercial & Armazenamento' : 'Ar-Condicionado Comercial & Residencial');
+
+            prepararOrcamentoServico(demandaSugerida);
+
+            const feedback = document.getElementById('orcamento-feedback');
+            const feedbackTexto = document.getElementById('orcamento-feedback-texto');
+            feedback.classList.remove('hidden');
+            feedbackTexto.textContent = `Capacidade estimada de ${btuFmt} BTU/h (${trFmt} TR) preenchida automaticamente no formulário.`;
+        }
+
+        document.getElementById('orcamento-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nome = document.getElementById('orcamento-nome').value.trim();
+            const telefone = document.getElementById('orcamento-telefone').value.trim();
+            const demanda = document.getElementById('orcamento-demanda').value;
+            const capacidade = document.getElementById('orcamento-capacidade').value.trim();
+            const mensagem = document.getElementById('orcamento-mensagem').value.trim();
+
+            let textoWhats = `Olá, *IRC Refrigeração & Climatização®️*! Gostaria de solicitar um orçamento:\n\n`;
+            textoWhats += `*Nome / Empresa:* ${nome}\n`;
+            textoWhats += `*Telefone:* ${telefone}\n`;
+            textoWhats += `*Tipo de Demanda:* ${demanda}\n`;
+            if (capacidade) {
+                textoWhats += `*Capacidade Estimada:* ${capacidade}\n`;
+            }
+            if (mensagem) {
+                textoWhats += `*Detalhes:* ${mensagem}\n`;
+            }
+
+            const feedback = document.getElementById('orcamento-feedback');
+            const feedbackTexto = document.getElementById('orcamento-feedback-texto');
+            feedback.classList.remove('hidden');
+            feedbackTexto.textContent = "Redirecionando para o WhatsApp oficial (85) 99778-5289...";
+
+            abrirWhatsAppIRC(textoWhats);
+        });
+    </script>
+</body>
+</html>
